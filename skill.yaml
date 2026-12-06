@@ -1,0 +1,6 @@
+name: "story_writing"
+title: "故事写作"
+version: "v1.1"
+description: "写小说、文章、故事与短文，产出可直接供剧本 skill 改编：立项按体量选入口并过 Logline 检验，核心梗三层定选题，人物按欲望-阻碍-选择与小传字段立住，金手指先列做不到再定能做，结构走分形扩写与排纲四问，题材先命中题材包，开篇按体量分档、正文按钩子与爽点密度分档推进；串链交付梗概、人物小传、正文、导语四件，并附作者意图包（必保清单、语感原句、包袱锚点）供剧本环直接使用。"
+category: "Work and knowledge"
+include_in_prompt: true
